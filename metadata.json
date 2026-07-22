@@ -1,0 +1,10 @@
+{
+  "name": "GeoAid",
+  "description": "A mobile-first mapping app for emergency and resource assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
