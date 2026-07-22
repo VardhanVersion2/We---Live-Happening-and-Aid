@@ -2,7 +2,7 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# We---Live-Happening-and-Aid
 
 This contains everything you need to run your app locally.
 
@@ -10,8 +10,7 @@ View your app in AI Studio: https://ai.studio/apps/62bae2c2-79d7-4963-9997-bee0b
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
    `npm install`
