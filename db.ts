@@ -1,7 +1,4 @@
-import dotenv from "dotenv";
 import { Pool, type PoolConfig } from "pg";
-
-dotenv.config();
 
 if (!process.env.DATABASE_URL) {
   throw new Error("DATABASE_URL environment variable is required");
@@ -126,3 +123,4 @@ export async function initDb(): Promise<void> {
     );
   }
 }
+
